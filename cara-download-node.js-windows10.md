@@ -26,5 +26,7 @@ Cara Download NodeJS
 
 7. Selesai
 
+![p](https://github.com/fajarbaguscahyo/tekweuad1800016073/blob/master/Screenshot%20(8).png)
+
 
 
